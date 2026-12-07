@@ -1,6 +1,6 @@
 # ma1800-web-art-project
 
-https://luvevelina.github.io/ma1800-web-art-project/ 
+https://luvevelina.github.io/ma1800-web-art-project/
 
 inspiration
 - https://thequietplaceproject.xyz/thequietplace (inspo of narrator)
